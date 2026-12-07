@@ -19,7 +19,6 @@
       retries: 5
     restart: unless-stopped
 
-
   Backend:
     image: python:3.12-slim
     container_name: Backend
@@ -32,8 +31,6 @@
       MariaDB:
         condition: service_healthy
     restart: unless-stopped
-
-
 
   Frontend:
     image: python:3.12-slim
@@ -65,7 +62,7 @@ volumes:
   mariadb_data:
 ```
 
-![]( "Logo Title Text 1")
+![](https://github.com/matveyframe/Lesson_28/blob/main/task1_result.PNG "Logo Title Text 1")
 
 
 2) Добавить к приложению nginx в роли reverse proxy
@@ -108,7 +105,7 @@ server {
 }
 ```
 
-![]( "Logo Title Text 1")
+![](https://github.com/matveyframe/Lesson_28/blob/main/task2_result.PNG "Logo Title Text 1")
 
 
 3) Написать скрипт, который проверяет ответы эндпоинтов /health и /ready и записывает в лог результат в примерно таком формате
@@ -143,7 +140,7 @@ with open("/home/matvey/healthcheck.log", "a") as log:
         print(stdout, end="")
 ```
 
-![]( "Logo Title Text 1")
+![](https://github.com/matveyframe/Lesson_28/blob/main/task3_result.PNG "Logo Title Text 1")
 
 
 4) Написать скрипт, который выполняет бэкап и восстановление из бэкапа базы данных.
@@ -173,7 +170,7 @@ elif action == "2":
     print("Backup restored")
 ```
 
-![]( "Logo Title Text 1")
+![](https://github.com/matveyframe/Lesson_28/blob/main/task4_result.PNG "Logo Title Text 1")
 
 
 
